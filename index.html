@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucid Forge | Solo Web Development Studio</title>
+  <meta name="description" content="Lucid Forge is a solo-founded web development studio crafting high-performance, scalable digital experiences.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="logo">
+          <div class="logo-icon"></div>
+          Lucid Forge
+        </a>
+        
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#process">Process</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+        </div>
+
+        <button class="mobile-menu-btn" aria-label="Toggle menu" id="mobileMenuBtn">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#work" class="mobile-nav-link">Work</a>
+    <a href="#process" class="mobile-nav-link">Process</a>
+    <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+    <a href="#contact" class="mobile-nav-link text-mint">Let's Talk</a>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">Available for new projects</div>
+        <h1 class="hero-title">
+          Forging digital <br>
+          <span class="text-mint">experiences</span> with precision.
+        </h1>
+        <p class="hero-description">
+          Lucid Forge is a founder-led software studio. I partner with forward-thinking brands to build high-performance, scalable, and beautifully crafted web applications from concept to deployment.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a Project</a>
+          <a href="#work" class="btn btn-outline">View My Work</a>
+        </div>
+
+        <div class="hero-code">
+          <div class="code-header">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+          </div>
+          <div class="code-body" id="terminal">
+            <span class="terminal-cursor">_</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">What I <span class="text-mint">forge</span></h2>
+        <p class="section-subtitle">End-to-end development services tailored to scale your business and elevate your digital presence.</p>
+        
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="service-title">Custom Web Development</h3>
+            <p class="service-desc">Bespoke web applications built with modern frameworks like Next.js and React, optimized for speed and scalability.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3 class="service-title">UI/UX Engineering</h3>
+            <p class="service-desc">Bridging the gap between design and development. I implement pixel-perfect, accessible, and interactive interfaces.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3 class="service-title">API & Backend Systems</h3>
+            <p class="service-desc">Robust, secure, and well-documented RESTful and GraphQL APIs designed to handle complex business logic.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            </div>
+            <h3 class="service-title">Performance Optimization</h3>
+            <p class="service-desc">Auditing and refining existing applications to achieve perfect Core Web Vitals and sub-second load times.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </div>
+            <h3 class="service-title">Technical Consulting</h3>
+            <p class="service-desc">Strategic guidance on tech stack selection, architecture planning, and scalable system design for startups.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+            </div>
+            <h3 class="service-title">Maintenance & Support</h3>
+            <p class="service-desc">Ongoing care, dependency updates, and feature iterations to keep your digital products running smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="section-title">Selected <span class="text-mint">work</span></h2>
+        <p class="section-subtitle">A glimpse into the platforms and products I've helped bring to life.</p>
+        
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-preview">
+              <span class="work-preview-label">Project Preview: 16:10</span>
+            </div>
+            <div class="work-info">
+              <h3 class="work-title">FinTech Dashboard</h3>
+              <p class="work-desc">A real-time analytics platform processing millions of data points with sub-second latency.</p>
+              <div class="work-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">D3.js</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-preview">
+              <span class="work-preview-label">Project Preview: 16:10</span>
+            </div>
+            <div class="work-info">
+              <h3 class="work-title">E-Commerce Headless</h3>
+              <p class="work-desc">A custom storefront decoupled from legacy CMS, improving Core Web Vitals by 40%.</p>
+              <div class="work-tags">
+                <span class="tag">React</span>
+                <span class="tag">Shopify API</span>
+                <span class="tag">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-preview">
+              <span class="work-preview-label">Project Preview: 16:10</span>
+            </div>
+            <div class="work-info">
+              <h3 class="work-title">SaaS Analytics Platform</h3>
+              <p class="work-desc">Multi-tenant B2B application with role-based access control and automated reporting.</p>
+              <div class="work-tags">
+                <span class="tag">Vue.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-preview">
+              <span class="work-preview-label">Project Preview: 16:10</span>
+            </div>
+            <div class="work-info">
+              <h3 class="work-title">Healthcare Patient Portal</h3>
+              <p class="work-desc">HIPAA-compliant web application for secure patient communication and record management.</p>
+              <div class="work-tags">
+                <span class="tag">React</span>
+                <span class="tag">Express</span>
+                <span class="tag">AWS</span>
+              </div>
+ are
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <h2 class="section-title">The <span class="text-mint">process</span></h2>
+        <p class="section-subtitle">A streamlined, transparent workflow designed to deliver results without the agency bloat.</p>
+        
+        <div class="process-grid">
+          <div class="process-step">
+            <h3 class="step-title">Discovery</h3>
+            <p class="step-desc">We align on your goals, target audience, and technical requirements to build a solid foundation.</p>
+          </div>
+          <div class="process-step">
+            <h3 class="step-title">Architecture</h3>
+            <p class="step-desc">I design the system architecture, select the optimal tech stack, and map out the development roadmap.</p>
+          </div>
+          <div class="process-step">
+            <h3 class="step-title">Development</h3>
+            <p class="step-desc">Agile, iterative coding with regular check-ins. You get access to a staging environment to track progress.</p>
+          </div>
+          <div class="process-step">
+            <h3 class="step-title">Deployment</h3>
+            <p class="step-desc">Rigorous testing, performance optimization, and a smooth launch, followed by ongoing support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="section-title">Client <span class="text-mint">testimonials</span></h2>
+        <p class="section-subtitle">Don't just take my word for it.</p>
+        
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="quote-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" style="color: var(--mint); opacity: 0.3;">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+            </div>
+            <p class="testimonial-text">"Working with Lucid Forge was a game-changer. The solo-founder approach meant direct communication, zero bureaucracy, and an exceptional final product that exceeded our performance goals."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SJ</div>
+              <div class="author-info">
+                <div class="author-name">Sarah Jenkins</div>
+                <div class="author-role">CTO, NovaTech Solutions</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" style="color: var(--mint); opacity: 0.3;">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+            </div>
+            <p class="testimonial-text">"The attention to detail and code quality is unmatched. Lucid Forge transformed our legacy system into a modern, blazing-fast application. Highly recommended for any serious tech project."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MR</div>
+              <div class="author-info">
+                <div class="author-name">Marcus Reed</div>
+                <div class="author-role">Founder, Apex Analytics</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Let's build <span class="text-mint">together</span></h2>
+        <p class="section-subtitle">Have a project in mind? Tell me about it, and I'll get back to you within 24 hours.</p>
+        
+        <div class="contact-layout">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="name">Name</label>
+              <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email</label>
+              <input type="email" id="email" class="form-input" placeholder="john@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Project Details</label>
+              <textarea id="message" class="form-textarea" placeholder="Tell me about your goals, timeline, and budget..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+
+          <div class="contact-info-block">
+            <h3 class="contact-info-title">Contact Information</h3>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>hello@lucidforge.dev</span>
+            </div>
+            <div class="contact-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Remote-First, Operating Globally</span>
+            </div>
+            <div class="contact-stack">
+              <p class="contact-stack-label">Preferred tech stack:</p>
+              <div class="work-tags">
+                <span class="tag">React / Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">AWS / Vercel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <div class="footer-brand">Lucid Forge</div>
+          <p class="footer-copy">© 2026 Lucid Forge. All rights reserved.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Twitter</a>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
