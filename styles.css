@@ -381,7 +381,12 @@ img {
   margin-bottom: 0.25rem;
   opacity: 0;
   animation: fadeIn 0.3s forwards;
+  white-space: pre; /* <-- ADD THIS: Ensures indentation spaces are rendered */
 }
+
+.keyword  { color: var(--keyword); }
+.variable { color: var(--mint); }
+.value    { color: var(--string); }
 
 .terminal-cursor {
   display: inline-block;

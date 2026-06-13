@@ -27,51 +27,94 @@ document.addEventListener('DOMContentLoaded', () => {
   // ── Terminal Typing Effect ──
   const terminal = document.getElementById('terminal');
   const cursor = document.querySelector('.terminal-cursor');
-  
+
   const terminalLines = [
-    { text: 'const lucidForge = {', className: 'code-keyword' },
-    { text: '  role: "Solo Founder & Lead Developer",', className: '' },
-    { text: '  stack: ["React", "Next.js", "Node", "TypeScript"],', className: '' },
-    { text: '  status: "Available for new projects"', className: 'text-mint' },
-    { text: '};', className: 'code-keyword' },
-    { text: '> Initializing build sequence...', className: 'text-mint', isCommand: true }
+    [
+      { text: 'const ', className: 'keyword' },
+      { text: 'lucidForge', className: 'variable' },
+      { text: ' = {', className: 'keyword' },
+    ],
+    [
+      { text: '  stack', className: '' },
+      { text: ': [', className: 'keyword' },
+      { text: '"React"', className: 'value' },
+      { text: ', ', className: 'keyword' },
+      { text: '"Next.js"', className: 'value' },
+      { text: ', ', className: 'keyword' },
+      { text: '"Node"', className: 'value' },
+      { text: ', ', className: 'keyword' },
+      { text: '"TypeScript"', className: 'value' },
+      { text: '],', className: 'keyword' },
+    ],
+    [
+      { text: '  available', className: '' },
+      { text: ': ', className: 'keyword' },
+      { text: 'true', className: 'variable' },
+      { text: ',', className: 'keyword' },
+    ],
+    [
+      { text: '  focus', className: '' },
+      { text: ': ', className: 'keyword' },
+      { text: '"shipping great products"', className: 'value' },
+      { text: ',', className: 'keyword' },
+    ],
+    [
+      { text: '};', className: 'keyword' },
+    ],
+    [
+      { text: '▶ Ready to build.', className: 'variable', isCommand: true },
+    ],
   ];
 
   let lineIndex = 0;
+  let tokenIndex = 0;
   let charIndex = 0;
-  let currentLineElement = null;
+  let currentLineEl = null;
+  let currentTokenEl = null;
 
   function typeLine() {
-    if (lineIndex >= terminalLines.length) {
-      return; // Finished typing
+    if (lineIndex >= terminalLines.length) return;
+
+    const tokens = terminalLines[lineIndex];
+
+    if (!currentLineEl) {
+      currentLineEl = document.createElement('span');
+      currentLineEl.className = 'terminal-line';
+      if (tokens[0].isCommand) currentLineEl.style.fontStyle = 'italic';
+      terminal.insertBefore(currentLineEl, cursor);
     }
 
-    const lineData = terminalLines[lineIndex];
-    
-    if (!currentLineElement) {
-      currentLineElement = document.createElement('span');
-      currentLineElement.className = `terminal-line ${lineData.className || ''}`;
-      // Insert before the cursor
-      terminal.insertBefore(currentLineElement, cursor);
+    const token = tokens[tokenIndex];
+
+    if (!currentTokenEl) {
+      currentTokenEl = document.createElement('span');
+      if (token.className) currentTokenEl.className = token.className;
+      currentLineEl.appendChild(currentTokenEl);
     }
 
-    if (charIndex < lineData.text.length) {
-      currentLineElement.textContent += lineData.text.charAt(charIndex);
+    if (charIndex < token.text.length) {
+      currentTokenEl.textContent += token.text.charAt(charIndex);
       charIndex++;
-      // Typing speed varies slightly for realism
-      const delay = lineData.isCommand ? 50 : Math.random() * 30 + 20;
+      const delay = token.isCommand ? 55 : Math.random() * 25 + 18;
       setTimeout(typeLine, delay);
     } else {
-      // Line finished, move to next
-      lineIndex++;
+      tokenIndex++;
       charIndex = 0;
-      currentLineElement = null;
-      setTimeout(typeLine, 300); // Pause between lines
+      currentTokenEl = null;
+
+      if (tokenIndex < tokens.length) {
+        setTimeout(typeLine, 0);
+      } else {
+        lineIndex++;
+        tokenIndex = 0;
+        currentLineEl = null;
+        setTimeout(typeLine, 280);
+      }
     }
   }
 
-  // Start typing effect after a short delay
   setTimeout(typeLine, 800);
+
 
   // ── Contact Form Handler ──
   const contactForm = document.getElementById('contactForm');
