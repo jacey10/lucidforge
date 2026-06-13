@@ -272,6 +272,10 @@ img {
   color: var(--mint);
 }
 
+.mobile-nav-link.text-mint {
+  color: var(--mint);
+}
+
 /* ── HERO SECTION ── */
 .hero {
   padding-top: 140px;
